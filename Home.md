@@ -6,6 +6,6 @@
 * [Understanding Git using Github](git-basics)
 * [Group Work In Github](group-work)
 
-## Advanced tutorials
+# Advanced tutorials
 * [Understanding Git on the command line](git-cmd)
 * [Group Work with Local and Github Repositories](group-work-2)
