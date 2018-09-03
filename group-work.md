@@ -6,14 +6,12 @@ In this activity, we will explore how to work in a group using github. To do thi
 
 Please start by creating a repo for your team.  Do the following:
 
-* One member goes to the link (right click open in new window): [workshop activity 2](https://classroom.github.com/g/IfIOkKmS)
+* One member goes to the link (right click open in new window): [Activity 2](https://classroom.github.com/g/xw3bG0fh)
 * Click it and create a name for your team in the process
-* Other members of the team now go to this link (right click open in new window): [workshop activity 2](https://classroom.github.com/g/IfIOkKmS)  (yes this is same as first link)
+* Other members of the team now go to this link (right click open in new window): [Activity 2](https://classroom.github.com/g/xw3bG0fh)  (yes this is same as first link)
   * at this point you should see a box with your team name, click it to join the team
 * You will all now have access to a repo.  In this repo there is a readme.md file and a song.md file.
   * You will eventually write a song to your song.md file
-
-NOTE: These links to form repos with appropriate group access was done by creating a group assignment using [github classroom](https://classroom.github.com)
 
 ### Issues:
 
